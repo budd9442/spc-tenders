@@ -5827,5 +5827,29 @@
     "document_url": "https://www.spc.lk/admin/api/tenders/document/35629",
     "document_id": "35629",
     "filename": "DHS_SA_NCB_55_27.pdf"
+  },
+  {
+    "tender_no": "DHS/SA/NCB/58/27",
+    "original_tender_no": "DHS/SA/NCB/58/27",
+    "category": "DHS/SA",
+    "procurement_type": "NCB",
+    "status": "Open",
+    "closing_date": "01-01-2027 09:00 am",
+    "view_url": "https://www.spc.lk/viewTender.php?hash=ff9b10f35cb6ac3c17e244e9d087e485a890d96b861822624daaeac936de6f61&url=https%3A%2F%2Fwww.spc.lk%2Fadmin%2Fapi%2Ftenders%2Fdocument%2F35641&id=35641",
+    "document_url": "https://www.spc.lk/admin/api/tenders/document/35641",
+    "document_id": "35641",
+    "filename": "DHS_SA_NCB_58_27.pdf"
+  },
+  {
+    "tender_no": "DHS/SA/NCB/59/27",
+    "original_tender_no": "DHS/SA/NCB/59/27",
+    "category": "DHS/SA",
+    "procurement_type": "NCB",
+    "status": "Open",
+    "closing_date": "01-01-2027 09:00 am",
+    "view_url": "https://www.spc.lk/viewTender.php?hash=7439c1e2bf77ac273309546269ef8c020410a1f0e4cf8fa33eb5b0f77762ea05&url=https%3A%2F%2Fwww.spc.lk%2Fadmin%2Fapi%2Ftenders%2Fdocument%2F35642&id=35642",
+    "document_url": "https://www.spc.lk/admin/api/tenders/document/35642",
+    "document_id": "35642",
+    "filename": "DHS_SA_NCB_59_27.pdf"
   }
 ]
