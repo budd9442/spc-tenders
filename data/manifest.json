@@ -5851,5 +5851,17 @@
     "document_url": "https://www.spc.lk/admin/api/tenders/document/35642",
     "document_id": "35642",
     "filename": "DHS_SA_NCB_59_27.pdf"
+  },
+  {
+    "tender_no": "DHS/SS/NCB/84/2027",
+    "original_tender_no": "DHS/SS/NCB/84/2027",
+    "category": "DHS/SS",
+    "procurement_type": "NCB",
+    "status": "Open",
+    "closing_date": "13-01-2027 09:00 am",
+    "view_url": "https://www.spc.lk/viewTender.php?hash=494831aa7eecf35e19f5aed5849dbe9483a39d20b374d577a92298dd645a4f15&url=https%3A%2F%2Fwww.spc.lk%2Fadmin%2Fapi%2Ftenders%2Fdocument%2F35658&id=35658",
+    "document_url": "https://www.spc.lk/admin/api/tenders/document/35658",
+    "document_id": "35658",
+    "filename": "DHS_SS_NCB_84_2027.pdf"
   }
 ]
